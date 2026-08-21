@@ -5,7 +5,9 @@
     <img src="fastlane/metadata/android/en-US/images/icon.png" width="192"/>
     
     
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/en/packages/com.s4nj1th.slauncher)
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/app.slauncher/)
+
+Or download the latest APK from the [Releases Section](https://github.com/s4nj1th/Slauncher/releases/latest).
 
 </div>
 
